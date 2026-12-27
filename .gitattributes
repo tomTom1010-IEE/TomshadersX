@@ -1,6 +1,10 @@
-# Export receipts describe exact artifact bytes on every checkout and on Pages.
-/docs/** -text
-# Accepted authoring mirrors are hash-bound to the infrastructure cohort.
-/Runtime/TomHairFeatherCamera.cs -text
-/Runtime/TomSkinSDFHead.cs -text
-/Runtime/TomTessellationBounds.cs -text
+# Preserve the audited source, native IDs and lookup data exactly.
+* -text
+*.shader diff
+*.cginc diff
+*.cs diff
+*.compute diff
+*.xml diff
+*.meta diff
+*.json diff
+*.bin binary
